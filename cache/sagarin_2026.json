@@ -2,967 +2,967 @@
   {
     "team": "Georgia",
     "sagarin_name": "Georgia",
-    "sagarin_rating": 97.96,
-    "predictor": 95.82,
+    "sagarin_rating": 99.68,
+    "predictor": 97.63,
     "sagarin_rank": 1
-  },
-  {
-    "team": "Texas",
-    "sagarin_name": "Texas",
-    "sagarin_rating": 94.21,
-    "predictor": 93.27,
-    "sagarin_rank": 2
   },
   {
     "team": "Notre Dame",
     "sagarin_name": "Notre Dame",
-    "sagarin_rating": 93.84,
-    "predictor": 93.53,
+    "sagarin_rating": 94.78,
+    "predictor": 94.13,
+    "sagarin_rank": 2
+  },
+  {
+    "team": "Texas",
+    "sagarin_name": "Texas",
+    "sagarin_rating": 94.04,
+    "predictor": 93.35,
     "sagarin_rank": 3
-  },
-  {
-    "team": "Oregon",
-    "sagarin_name": "Oregon",
-    "sagarin_rating": 92.41,
-    "predictor": 92.57,
-    "sagarin_rank": 4
-  },
-  {
-    "team": "Alabama",
-    "sagarin_name": "Alabama",
-    "sagarin_rating": 92.05,
-    "predictor": 91.27,
-    "sagarin_rank": 5
-  },
-  {
-    "team": "Tennessee",
-    "sagarin_name": "Tennessee",
-    "sagarin_rating": 91.19,
-    "predictor": 89.69,
-    "sagarin_rank": 6
-  },
-  {
-    "team": "Miami",
-    "sagarin_name": "Miami-Florida",
-    "sagarin_rating": 89.8,
-    "predictor": 90.0,
-    "sagarin_rank": 7
-  },
-  {
-    "team": "Wake Forest",
-    "sagarin_name": "Wake Forest",
-    "sagarin_rating": 89.32,
-    "predictor": 87.87,
-    "sagarin_rank": 8
   },
   {
     "team": "Ohio State",
     "sagarin_name": "Ohio State",
-    "sagarin_rating": 89.06,
-    "predictor": 91.21,
+    "sagarin_rating": 91.87,
+    "predictor": 93.3,
+    "sagarin_rank": 4
+  },
+  {
+    "team": "Tennessee",
+    "sagarin_name": "Tennessee",
+    "sagarin_rating": 90.92,
+    "predictor": 89.56,
+    "sagarin_rank": 5
+  },
+  {
+    "team": "Miami",
+    "sagarin_name": "Miami-Florida",
+    "sagarin_rating": 90.31,
+    "predictor": 90.18,
+    "sagarin_rank": 6
+  },
+  {
+    "team": "Oregon",
+    "sagarin_name": "Oregon",
+    "sagarin_rating": 90.11,
+    "predictor": 91.33,
+    "sagarin_rank": 7
+  },
+  {
+    "team": "Alabama",
+    "sagarin_name": "Alabama",
+    "sagarin_rating": 90.08,
+    "predictor": 90.37,
+    "sagarin_rank": 8
+  },
+  {
+    "team": "Wake Forest",
+    "sagarin_name": "Wake Forest",
+    "sagarin_rating": 90.04,
+    "predictor": 88.64,
     "sagarin_rank": 9
   },
   {
-    "team": "LSU",
-    "sagarin_name": "LSU",
-    "sagarin_rating": 88.43,
-    "predictor": 89.22,
+    "team": "Iowa",
+    "sagarin_name": "Iowa",
+    "sagarin_rating": 89.52,
+    "predictor": 88.26,
     "sagarin_rank": 10
   },
   {
     "team": "Utah",
     "sagarin_name": "Utah",
-    "sagarin_rating": 88.37,
-    "predictor": 86.04,
+    "sagarin_rating": 89.14,
+    "predictor": 86.86,
     "sagarin_rank": 11
   },
   {
-    "team": "Iowa",
-    "sagarin_name": "Iowa",
-    "sagarin_rating": 87.85,
-    "predictor": 86.81,
+    "team": "LSU",
+    "sagarin_name": "LSU",
+    "sagarin_rating": 88.77,
+    "predictor": 89.28,
     "sagarin_rank": 12
   },
   {
     "team": "Indiana",
     "sagarin_name": "Indiana",
-    "sagarin_rating": 87.78,
-    "predictor": 88.97,
+    "sagarin_rating": 88.75,
+    "predictor": 89.74,
     "sagarin_rank": 13
   },
   {
     "team": "Texas Tech",
     "sagarin_name": "Texas Tech",
-    "sagarin_rating": 86.68,
-    "predictor": 85.19,
+    "sagarin_rating": 87.63,
+    "predictor": 85.96,
     "sagarin_rank": 14
   },
   {
     "team": "Ole Miss",
     "sagarin_name": "Mississippi",
-    "sagarin_rating": 86.0,
-    "predictor": 87.06,
+    "sagarin_rating": 87.1,
+    "predictor": 88.03,
     "sagarin_rank": 15
-  },
-  {
-    "team": "Oklahoma",
-    "sagarin_name": "Oklahoma",
-    "sagarin_rating": 85.66,
-    "predictor": 86.06,
-    "sagarin_rank": 16
-  },
-  {
-    "team": "Louisville",
-    "sagarin_name": "Louisville",
-    "sagarin_rating": 85.45,
-    "predictor": 85.21,
-    "sagarin_rank": 17
-  },
-  {
-    "team": "UCLA",
-    "sagarin_name": "UCLA",
-    "sagarin_rating": 85.33,
-    "predictor": 84.52,
-    "sagarin_rank": 18
-  },
-  {
-    "team": "BYU",
-    "sagarin_name": "BYU",
-    "sagarin_rating": 84.2,
-    "predictor": 83.06,
-    "sagarin_rank": 19
-  },
-  {
-    "team": "Nebraska",
-    "sagarin_name": "Nebraska",
-    "sagarin_rating": 83.55,
-    "predictor": 84.12,
-    "sagarin_rank": 20
-  },
-  {
-    "team": "Missouri",
-    "sagarin_name": "Missouri",
-    "sagarin_rating": 83.53,
-    "predictor": 83.62,
-    "sagarin_rank": 21
   },
   {
     "team": "USC",
     "sagarin_name": "Southern California",
-    "sagarin_rating": 83.11,
-    "predictor": 84.22,
-    "sagarin_rank": 22
+    "sagarin_rating": 86.57,
+    "predictor": 87.06,
+    "sagarin_rank": 16
   },
   {
-    "team": "Wisconsin",
-    "sagarin_name": "Wisconsin",
-    "sagarin_rating": 82.46,
-    "predictor": 82.62,
-    "sagarin_rank": 23
+    "team": "Oklahoma",
+    "sagarin_name": "Oklahoma",
+    "sagarin_rating": 86.27,
+    "predictor": 86.44,
+    "sagarin_rank": 17
+  },
+  {
+    "team": "BYU",
+    "sagarin_name": "BYU",
+    "sagarin_rating": 85.71,
+    "predictor": 84.33,
+    "sagarin_rank": 18
+  },
+  {
+    "team": "Louisville",
+    "sagarin_name": "Louisville",
+    "sagarin_rating": 84.08,
+    "predictor": 84.34,
+    "sagarin_rank": 19
   },
   {
     "team": "Florida",
     "sagarin_name": "Florida",
-    "sagarin_rating": 82.46,
-    "predictor": 83.8,
-    "sagarin_rank": 24
-  },
-  {
-    "team": "Arizona",
-    "sagarin_name": "Arizona",
-    "sagarin_rating": 81.72,
-    "predictor": 80.97,
-    "sagarin_rank": 25
+    "sagarin_rating": 83.82,
+    "predictor": 84.69,
+    "sagarin_rank": 20
   },
   {
     "team": "Auburn",
     "sagarin_name": "Auburn",
-    "sagarin_rating": 81.29,
-    "predictor": 82.08,
-    "sagarin_rank": 26
+    "sagarin_rating": 83.71,
+    "predictor": 83.86,
+    "sagarin_rank": 21
   },
   {
-    "team": "Oklahoma State",
-    "sagarin_name": "Oklahoma State",
-    "sagarin_rating": 81.12,
-    "predictor": 80.72,
-    "sagarin_rank": 27
+    "team": "Wisconsin",
+    "sagarin_name": "Wisconsin",
+    "sagarin_rating": 83.63,
+    "predictor": 83.56,
+    "sagarin_rank": 22
+  },
+  {
+    "team": "Missouri",
+    "sagarin_name": "Missouri",
+    "sagarin_rating": 83.45,
+    "predictor": 83.96,
+    "sagarin_rank": 23
+  },
+  {
+    "team": "Arizona",
+    "sagarin_name": "Arizona",
+    "sagarin_rating": 83.03,
+    "predictor": 81.99,
+    "sagarin_rank": 24
   },
   {
     "team": "Washington",
     "sagarin_name": "Washington",
-    "sagarin_rating": 80.51,
-    "predictor": 80.89,
-    "sagarin_rank": 28
+    "sagarin_rating": 82.88,
+    "predictor": 82.73,
+    "sagarin_rank": 25
+  },
+  {
+    "team": "Nebraska",
+    "sagarin_name": "Nebraska",
+    "sagarin_rating": 82.12,
+    "predictor": 83.17,
+    "sagarin_rank": 26
+  },
+  {
+    "team": "UCLA",
+    "sagarin_name": "UCLA",
+    "sagarin_rating": 81.9,
+    "predictor": 81.88,
+    "sagarin_rank": 27
   },
   {
     "team": "Northwestern",
     "sagarin_name": "Northwestern",
-    "sagarin_rating": 80.48,
-    "predictor": 81.53,
+    "sagarin_rating": 81.74,
+    "predictor": 82.44,
+    "sagarin_rank": 28
+  },
+  {
+    "team": "Oklahoma State",
+    "sagarin_name": "Oklahoma State",
+    "sagarin_rating": 80.69,
+    "predictor": 80.36,
     "sagarin_rank": 29
-  },
-  {
-    "team": "South Carolina",
-    "sagarin_name": "South Carolina",
-    "sagarin_rating": 79.96,
-    "predictor": 80.98,
-    "sagarin_rank": 30
-  },
-  {
-    "team": "Penn State",
-    "sagarin_name": "Penn State",
-    "sagarin_rating": 79.85,
-    "predictor": 81.62,
-    "sagarin_rank": 31
-  },
-  {
-    "team": "Houston",
-    "sagarin_name": "Houston",
-    "sagarin_rating": 79.82,
-    "predictor": 79.32,
-    "sagarin_rank": 32
   },
   {
     "team": "Kentucky",
     "sagarin_name": "Kentucky",
-    "sagarin_rating": 79.72,
-    "predictor": 80.34,
-    "sagarin_rank": 33
+    "sagarin_rating": 80.64,
+    "predictor": 80.99,
+    "sagarin_rank": 30
   },
   {
-    "team": "Duke",
-    "sagarin_name": "Duke",
-    "sagarin_rating": 79.4,
-    "predictor": 79.96,
-    "sagarin_rank": 34
+    "team": "Houston",
+    "sagarin_name": "Houston",
+    "sagarin_rating": 80.29,
+    "predictor": 79.7,
+    "sagarin_rank": 31
+  },
+  {
+    "team": "Penn State",
+    "sagarin_name": "Penn State",
+    "sagarin_rating": 79.57,
+    "predictor": 81.26,
+    "sagarin_rank": 32
+  },
+  {
+    "team": "South Carolina",
+    "sagarin_name": "South Carolina",
+    "sagarin_rating": 79.29,
+    "predictor": 80.6,
+    "sagarin_rank": 33
   },
   {
     "team": "Baylor",
     "sagarin_name": "Baylor",
-    "sagarin_rating": 79.13,
-    "predictor": 79.24,
-    "sagarin_rank": 35
-  },
-  {
-    "team": "Illinois",
-    "sagarin_name": "Illinois",
-    "sagarin_rating": 78.41,
-    "predictor": 79.55,
-    "sagarin_rank": 36
+    "sagarin_rating": 79.09,
+    "predictor": 79.22,
+    "sagarin_rank": 34
   },
   {
     "team": "Texas A&M",
     "sagarin_name": "Texas A&M",
-    "sagarin_rating": 78.41,
-    "predictor": 81.37,
-    "sagarin_rank": 37
+    "sagarin_rating": 78.91,
+    "predictor": 81.73,
+    "sagarin_rank": 35
   },
   {
-    "team": "Michigan",
-    "sagarin_name": "Michigan",
-    "sagarin_rating": 77.61,
-    "predictor": 80.14,
-    "sagarin_rank": 38
-  },
-  {
-    "team": "SMU",
-    "sagarin_name": "SMU",
-    "sagarin_rating": 77.3,
-    "predictor": 78.11,
-    "sagarin_rank": 39
-  },
-  {
-    "team": "Kansas",
-    "sagarin_name": "Kansas",
-    "sagarin_rating": 75.77,
-    "predictor": 76.73,
-    "sagarin_rank": 40
-  },
-  {
-    "team": "TCU",
-    "sagarin_name": "TCU",
-    "sagarin_rating": 75.72,
-    "predictor": 76.33,
-    "sagarin_rank": 41
-  },
-  {
-    "team": "Clemson",
-    "sagarin_name": "Clemson",
-    "sagarin_rating": 75.61,
-    "predictor": 75.61,
-    "sagarin_rank": 42
+    "team": "Duke",
+    "sagarin_name": "Duke",
+    "sagarin_rating": 78.3,
+    "predictor": 79.1,
+    "sagarin_rank": 36
   },
   {
     "team": "North Carolina",
     "sagarin_name": "North Carolina",
-    "sagarin_rating": 75.56,
-    "predictor": 76.08,
-    "sagarin_rank": 43
+    "sagarin_rating": 77.24,
+    "predictor": 77.61,
+    "sagarin_rank": 37
   },
   {
-    "team": "Arizona State",
-    "sagarin_name": "Arizona State",
-    "sagarin_rating": 75.51,
-    "predictor": 75.18,
-    "sagarin_rank": 44
-  },
-  {
-    "team": "Boise State",
-    "sagarin_name": "Boise State",
-    "sagarin_rating": 75.3,
-    "predictor": 73.9,
-    "sagarin_rank": 45
+    "team": "Illinois",
+    "sagarin_name": "Illinois",
+    "sagarin_rating": 77.17,
+    "predictor": 78.6,
+    "sagarin_rank": 38
   },
   {
     "team": "Virginia",
     "sagarin_name": "Virginia",
-    "sagarin_rating": 75.07,
-    "predictor": 75.96,
-    "sagarin_rank": 46
+    "sagarin_rating": 76.92,
+    "predictor": 77.55,
+    "sagarin_rank": 39
   },
   {
-    "team": "UCF",
-    "sagarin_name": "Central Florida(UCF)",
-    "sagarin_rating": 74.82,
-    "predictor": 74.68,
-    "sagarin_rank": 47
+    "team": "Clemson",
+    "sagarin_name": "Clemson",
+    "sagarin_rating": 76.3,
+    "predictor": 76.11,
+    "sagarin_rank": 40
+  },
+  {
+    "team": "Kansas",
+    "sagarin_name": "Kansas",
+    "sagarin_rating": 75.98,
+    "predictor": 76.85,
+    "sagarin_rank": 41
+  },
+  {
+    "team": "SMU",
+    "sagarin_name": "SMU",
+    "sagarin_rating": 75.96,
+    "predictor": 77.19,
+    "sagarin_rank": 42
+  },
+  {
+    "team": "Boise State",
+    "sagarin_name": "Boise State",
+    "sagarin_rating": 75.11,
+    "predictor": 73.53,
+    "sagarin_rank": 43
+  },
+  {
+    "team": "TCU",
+    "sagarin_name": "TCU",
+    "sagarin_rating": 75.06,
+    "predictor": 75.73,
+    "sagarin_rank": 44
+  },
+  {
+    "team": "Michigan",
+    "sagarin_name": "Michigan",
+    "sagarin_rating": 74.88,
+    "predictor": 77.5,
+    "sagarin_rank": 45
   },
   {
     "team": "Arkansas",
     "sagarin_name": "Arkansas",
-    "sagarin_rating": 74.76,
-    "predictor": 75.55,
+    "sagarin_rating": 74.75,
+    "predictor": 75.87,
+    "sagarin_rank": 46
+  },
+  {
+    "team": "Arizona State",
+    "sagarin_name": "Arizona State",
+    "sagarin_rating": 74.26,
+    "predictor": 74.12,
+    "sagarin_rank": 47
+  },
+  {
+    "team": "Iowa State",
+    "sagarin_name": "Iowa State",
+    "sagarin_rating": 73.67,
+    "predictor": 73.23,
     "sagarin_rank": 48
-  },
-  {
-    "team": "Minnesota",
-    "sagarin_name": "Minnesota",
-    "sagarin_rating": 74.42,
-    "predictor": 75.41,
-    "sagarin_rank": 49
-  },
-  {
-    "team": "Texas State",
-    "sagarin_name": "Texas State",
-    "sagarin_rating": 73.45,
-    "predictor": 72.18,
-    "sagarin_rank": 50
-  },
-  {
-    "team": "Pittsburgh",
-    "sagarin_name": "Pittsburgh",
-    "sagarin_rating": 73.07,
-    "predictor": 74.85,
-    "sagarin_rank": 51
-  },
-  {
-    "team": "Florida State",
-    "sagarin_name": "Florida State",
-    "sagarin_rating": 73.05,
-    "predictor": 74.52,
-    "sagarin_rank": 52
   },
   {
     "team": "Vanderbilt",
     "sagarin_name": "Vanderbilt",
-    "sagarin_rating": 72.97,
-    "predictor": 74.26,
+    "sagarin_rating": 73.39,
+    "predictor": 74.82,
+    "sagarin_rank": 49
+  },
+  {
+    "team": "Minnesota",
+    "sagarin_name": "Minnesota",
+    "sagarin_rating": 73.05,
+    "predictor": 74.28,
+    "sagarin_rank": 50
+  },
+  {
+    "team": "UCF",
+    "sagarin_name": "Central Florida(UCF)",
+    "sagarin_rating": 72.62,
+    "predictor": 72.79,
+    "sagarin_rank": 51
+  },
+  {
+    "team": "Colorado",
+    "sagarin_name": "Colorado",
+    "sagarin_rating": 72.4,
+    "predictor": 72.13,
+    "sagarin_rank": 52
+  },
+  {
+    "team": "New Mexico",
+    "sagarin_name": "New Mexico",
+    "sagarin_rating": 72.38,
+    "predictor": 71.23,
     "sagarin_rank": 53
   },
   {
     "team": "Mississippi State",
     "sagarin_name": "Mississippi State",
-    "sagarin_rating": 72.62,
-    "predictor": 74.64,
+    "sagarin_rating": 72.11,
+    "predictor": 74.17,
     "sagarin_rank": 54
   },
   {
-    "team": "Iowa State",
-    "sagarin_name": "Iowa State",
-    "sagarin_rating": 72.31,
-    "predictor": 72.1,
+    "team": "Texas State",
+    "sagarin_name": "Texas State",
+    "sagarin_rating": 71.81,
+    "predictor": 70.81,
     "sagarin_rank": 55
+  },
+  {
+    "team": "Florida State",
+    "sagarin_name": "Florida State",
+    "sagarin_rating": 71.57,
+    "predictor": 73.43,
+    "sagarin_rank": 56
   },
   {
     "team": "West Virginia",
     "sagarin_name": "West Virginia",
-    "sagarin_rating": 71.86,
-    "predictor": 72.15,
-    "sagarin_rank": 56
-  },
-  {
-    "team": "Cincinnati",
-    "sagarin_name": "Cincinnati",
-    "sagarin_rating": 71.74,
-    "predictor": 71.32,
+    "sagarin_rating": 71.53,
+    "predictor": 71.75,
     "sagarin_rank": 57
   },
   {
-    "team": "Virginia Tech",
-    "sagarin_name": "Virginia Tech",
-    "sagarin_rating": 71.67,
-    "predictor": 72.58,
+    "team": "Maryland",
+    "sagarin_name": "Maryland",
+    "sagarin_rating": 71.37,
+    "predictor": 72.4,
     "sagarin_rank": 58
-  },
-  {
-    "team": "NC State",
-    "sagarin_name": "NC State",
-    "sagarin_rating": 71.52,
-    "predictor": 72.92,
-    "sagarin_rank": 59
-  },
-  {
-    "team": "Louisiana Tech",
-    "sagarin_name": "Louisiana Tech",
-    "sagarin_rating": 71.2,
-    "predictor": 69.72,
-    "sagarin_rank": 60
   },
   {
     "team": "Michigan State",
     "sagarin_name": "Michigan State",
     "sagarin_rating": 71.18,
-    "predictor": 72.74,
-    "sagarin_rank": 61
-  },
-  {
-    "team": "New Mexico",
-    "sagarin_name": "New Mexico",
-    "sagarin_rating": 70.94,
-    "predictor": 70.1,
-    "sagarin_rank": 62
-  },
-  {
-    "team": "Maryland",
-    "sagarin_name": "Maryland",
-    "sagarin_rating": 70.71,
-    "predictor": 71.53,
-    "sagarin_rank": 63
-  },
-  {
-    "team": "Kansas State",
-    "sagarin_name": "Kansas State",
-    "sagarin_rating": 70.46,
-    "predictor": 71.47,
-    "sagarin_rank": 64
-  },
-  {
-    "team": "Colorado",
-    "sagarin_name": "Colorado",
-    "sagarin_rating": 70.34,
-    "predictor": 70.46,
-    "sagarin_rank": 65
-  },
-  {
-    "team": "Syracuse",
-    "sagarin_name": "Syracuse",
-    "sagarin_rating": 70.11,
-    "predictor": 71.25,
-    "sagarin_rank": 66
-  },
-  {
-    "team": "Liberty",
-    "sagarin_name": "Liberty",
-    "sagarin_rating": 70.03,
-    "predictor": 67.95,
-    "sagarin_rank": 67
-  },
-  {
-    "team": "Purdue",
-    "sagarin_name": "Purdue",
-    "sagarin_rating": 69.29,
-    "predictor": 71.26,
-    "sagarin_rank": 69
-  },
-  {
-    "team": "Tulsa",
-    "sagarin_name": "Tulsa",
-    "sagarin_rating": 68.81,
-    "predictor": 67.87,
-    "sagarin_rank": 70
-  },
-  {
-    "team": "Oregon State",
-    "sagarin_name": "Oregon State",
-    "sagarin_rating": 68.71,
-    "predictor": 68.44,
-    "sagarin_rank": 71
-  },
-  {
-    "team": "Memphis",
-    "sagarin_name": "Memphis",
-    "sagarin_rating": 68.66,
-    "predictor": 67.9,
-    "sagarin_rank": 72
-  },
-  {
-    "team": "Georgia Tech",
-    "sagarin_name": "Georgia Tech",
-    "sagarin_rating": 68.49,
-    "predictor": 70.17,
-    "sagarin_rank": 73
-  },
-  {
-    "team": "Georgia Southern",
-    "sagarin_name": "Georgia Southern",
-    "sagarin_rating": 67.72,
-    "predictor": 66.32,
-    "sagarin_rank": 74
+    "predictor": 72.25,
+    "sagarin_rank": 59
   },
   {
     "team": "James Madison",
     "sagarin_name": "James Madison",
-    "sagarin_rating": 67.68,
-    "predictor": 66.83,
-    "sagarin_rank": 75
+    "sagarin_rating": 71.04,
+    "predictor": 70.51,
+    "sagarin_rank": 60
   },
   {
-    "team": "Air Force",
-    "sagarin_name": "Air Force",
-    "sagarin_rating": 67.44,
-    "predictor": 65.93,
-    "sagarin_rank": 76
+    "team": "Oregon State",
+    "sagarin_name": "Oregon State",
+    "sagarin_rating": 71.03,
+    "predictor": 70.46,
+    "sagarin_rank": 61
+  },
+  {
+    "team": "Georgia Southern",
+    "sagarin_name": "Georgia Southern",
+    "sagarin_rating": 70.65,
+    "predictor": 69.37,
+    "sagarin_rank": 62
+  },
+  {
+    "team": "Cincinnati",
+    "sagarin_name": "Cincinnati",
+    "sagarin_rating": 70.56,
+    "predictor": 70.31,
+    "sagarin_rank": 63
+  },
+  {
+    "team": "Liberty",
+    "sagarin_name": "Liberty",
+    "sagarin_rating": 70.43,
+    "predictor": 68.23,
+    "sagarin_rank": 64
+  },
+  {
+    "team": "NC State",
+    "sagarin_name": "NC State",
+    "sagarin_rating": 69.42,
+    "predictor": 71.02,
+    "sagarin_rank": 66
+  },
+  {
+    "team": "Kansas State",
+    "sagarin_name": "Kansas State",
+    "sagarin_rating": 69.21,
+    "predictor": 70.18,
+    "sagarin_rank": 67
+  },
+  {
+    "team": "Pittsburgh",
+    "sagarin_name": "Pittsburgh",
+    "sagarin_rating": 69.16,
+    "predictor": 71.2,
+    "sagarin_rank": 68
+  },
+  {
+    "team": "Virginia Tech",
+    "sagarin_name": "Virginia Tech",
+    "sagarin_rating": 69.1,
+    "predictor": 70.58,
+    "sagarin_rank": 69
+  },
+  {
+    "team": "Purdue",
+    "sagarin_name": "Purdue",
+    "sagarin_rating": 69.02,
+    "predictor": 71.04,
+    "sagarin_rank": 70
+  },
+  {
+    "team": "Syracuse",
+    "sagarin_name": "Syracuse",
+    "sagarin_rating": 68.76,
+    "predictor": 70.38,
+    "sagarin_rank": 71
   },
   {
     "team": "Stanford",
     "sagarin_name": "Stanford",
-    "sagarin_rating": 67.41,
-    "predictor": 66.76,
-    "sagarin_rank": 77
+    "sagarin_rating": 68.1,
+    "predictor": 67.37,
+    "sagarin_rank": 72
   },
   {
-    "team": "Boston College",
-    "sagarin_name": "Boston College",
-    "sagarin_rating": 67.33,
-    "predictor": 66.91,
-    "sagarin_rank": 78
+    "team": "Tulsa",
+    "sagarin_name": "Tulsa",
+    "sagarin_rating": 67.87,
+    "predictor": 67.12,
+    "sagarin_rank": 73
   },
   {
     "team": "UTSA",
     "sagarin_name": "UTSA",
-    "sagarin_rating": 67.25,
-    "predictor": 65.17,
-    "sagarin_rank": 79
+    "sagarin_rating": 67.85,
+    "predictor": 65.67,
+    "sagarin_rank": 74
   },
   {
-    "team": "Rutgers",
-    "sagarin_name": "Rutgers",
-    "sagarin_rating": 66.58,
-    "predictor": 68.39,
-    "sagarin_rank": 80
-  },
-  {
-    "team": "Fresno State",
-    "sagarin_name": "Fresno State",
-    "sagarin_rating": 66.48,
-    "predictor": 65.44,
-    "sagarin_rank": 81
+    "team": "Louisiana Tech",
+    "sagarin_name": "Louisiana Tech",
+    "sagarin_rating": 67.79,
+    "predictor": 66.3,
+    "sagarin_rank": 75
   },
   {
     "team": "North Texas",
     "sagarin_name": "North Texas",
-    "sagarin_rating": 66.48,
-    "predictor": 65.86,
-    "sagarin_rank": 82
+    "sagarin_rating": 66.88,
+    "predictor": 66.11,
+    "sagarin_rank": 77
+  },
+  {
+    "team": "Rutgers",
+    "sagarin_name": "Rutgers",
+    "sagarin_rating": 66.29,
+    "predictor": 68.31,
+    "sagarin_rank": 78
   },
   {
     "team": "North Dakota State",
     "sagarin_name": "North Dakota State",
-    "sagarin_rating": 66.43,
-    "predictor": 65.26,
-    "sagarin_rank": 83
+    "sagarin_rating": 66.13,
+    "predictor": 64.78,
+    "sagarin_rank": 79
   },
   {
     "team": "Florida Atlantic",
     "sagarin_name": "Florida Atlantic",
-    "sagarin_rating": 64.15,
-    "predictor": 62.69,
-    "sagarin_rank": 85
+    "sagarin_rating": 66.05,
+    "predictor": 64.42,
+    "sagarin_rank": 80
   },
   {
-    "team": "Navy",
-    "sagarin_name": "Navy",
-    "sagarin_rating": 64.15,
-    "predictor": 64.16,
-    "sagarin_rank": 86
+    "team": "Memphis",
+    "sagarin_name": "Memphis",
+    "sagarin_rating": 66.02,
+    "predictor": 65.68,
+    "sagarin_rank": 81
+  },
+  {
+    "team": "Georgia Tech",
+    "sagarin_name": "Georgia Tech",
+    "sagarin_rating": 65.81,
+    "predictor": 67.37,
+    "sagarin_rank": 82
+  },
+  {
+    "team": "Boston College",
+    "sagarin_name": "Boston College",
+    "sagarin_rating": 65.64,
+    "predictor": 65.49,
+    "sagarin_rank": 83
+  },
+  {
+    "team": "Air Force",
+    "sagarin_name": "Air Force",
+    "sagarin_rating": 65.56,
+    "predictor": 64.24,
+    "sagarin_rank": 84
   },
   {
     "team": "UConn",
     "sagarin_name": "Connecticut",
-    "sagarin_rating": 64.02,
-    "predictor": 63.72,
-    "sagarin_rank": 87
+    "sagarin_rating": 64.68,
+    "predictor": 64.07,
+    "sagarin_rank": 85
   },
   {
-    "team": "Louisiana",
-    "sagarin_name": "Louisiana-Lafayette",
-    "sagarin_rating": 63.81,
-    "predictor": 62.3,
-    "sagarin_rank": 88
+    "team": "Fresno State",
+    "sagarin_name": "Fresno State",
+    "sagarin_rating": 64.43,
+    "predictor": 63.63,
+    "sagarin_rank": 86
   },
   {
     "team": "Army",
     "sagarin_name": "Army West Point",
-    "sagarin_rating": 63.66,
-    "predictor": 63.85,
-    "sagarin_rank": 89
-  },
-  {
-    "team": "San Diego State",
-    "sagarin_name": "San Diego State",
-    "sagarin_rating": 63.41,
-    "predictor": 61.77,
-    "sagarin_rank": 90
-  },
-  {
-    "team": "Western Michigan",
-    "sagarin_name": "Western Michigan",
-    "sagarin_rating": 63.17,
-    "predictor": 61.99,
-    "sagarin_rank": 91
-  },
-  {
-    "team": "Toledo",
-    "sagarin_name": "Toledo",
-    "sagarin_rating": 62.78,
-    "predictor": 61.52,
-    "sagarin_rank": 93
+    "sagarin_rating": 64.07,
+    "predictor": 63.76,
+    "sagarin_rank": 87
   },
   {
     "team": "UNLV",
     "sagarin_name": "UNLV",
-    "sagarin_rating": 62.51,
-    "predictor": 61.36,
+    "sagarin_rating": 63.87,
+    "predictor": 62.6,
+    "sagarin_rank": 88
+  },
+  {
+    "team": "Louisiana",
+    "sagarin_name": "Louisiana-Lafayette",
+    "sagarin_rating": 63.3,
+    "predictor": 61.61,
+    "sagarin_rank": 89
+  },
+  {
+    "team": "Utah State",
+    "sagarin_name": "Utah State",
+    "sagarin_rating": 63.05,
+    "predictor": 61.92,
+    "sagarin_rank": 90
+  },
+  {
+    "team": "San Diego State",
+    "sagarin_name": "San Diego State",
+    "sagarin_rating": 62.99,
+    "predictor": 61.53,
+    "sagarin_rank": 91
+  },
+  {
+    "team": "California",
+    "sagarin_name": "California",
+    "sagarin_rating": 62.81,
+    "predictor": 64.37,
+    "sagarin_rank": 92
+  },
+  {
+    "team": "Toledo",
+    "sagarin_name": "Toledo",
+    "sagarin_rating": 62.67,
+    "predictor": 61.33,
+    "sagarin_rank": 93
+  },
+  {
+    "team": "Navy",
+    "sagarin_name": "Navy",
+    "sagarin_rating": 62.58,
+    "predictor": 62.33,
     "sagarin_rank": 94
   },
   {
     "team": "Washington State",
     "sagarin_name": "Washington State",
-    "sagarin_rating": 61.82,
-    "predictor": 63.11,
-    "sagarin_rank": 96
+    "sagarin_rating": 62.57,
+    "predictor": 63.4,
+    "sagarin_rank": 95
   },
   {
-    "team": "Utah State",
-    "sagarin_name": "Utah State",
-    "sagarin_rating": 61.15,
-    "predictor": 60.35,
+    "team": "Jacksonville State",
+    "sagarin_name": "Jacksonville State",
+    "sagarin_rating": 61.9,
+    "predictor": 60.22,
+    "sagarin_rank": 97
+  },
+  {
+    "team": "Western Michigan",
+    "sagarin_name": "Western Michigan",
+    "sagarin_rating": 61.75,
+    "predictor": 60.91,
     "sagarin_rank": 98
   },
   {
     "team": "South Florida",
     "sagarin_name": "South Florida",
-    "sagarin_rating": 60.41,
-    "predictor": 60.04,
+    "sagarin_rating": 60.93,
+    "predictor": 60.4,
     "sagarin_rank": 100
-  },
-  {
-    "team": "Jacksonville State",
-    "sagarin_name": "Jacksonville State",
-    "sagarin_rating": 60.28,
-    "predictor": 59.04,
-    "sagarin_rank": 101
-  },
-  {
-    "team": "East Carolina",
-    "sagarin_name": "East Carolina",
-    "sagarin_rating": 60.2,
-    "predictor": 59.06,
-    "sagarin_rank": 102
-  },
-  {
-    "team": "California",
-    "sagarin_name": "California",
-    "sagarin_rating": 59.58,
-    "predictor": 61.32,
-    "sagarin_rank": 103
-  },
-  {
-    "team": "Delaware",
-    "sagarin_name": "Delaware",
-    "sagarin_rating": 59.18,
-    "predictor": 57.75,
-    "sagarin_rank": 104
-  },
-  {
-    "team": "Tulane",
-    "sagarin_name": "Tulane",
-    "sagarin_rating": 58.84,
-    "predictor": 57.18,
-    "sagarin_rank": 105
   },
   {
     "team": "Miami (OH)",
     "sagarin_name": "Miami-Ohio",
-    "sagarin_rating": 58.81,
-    "predictor": 57.72,
-    "sagarin_rank": 106
-  },
-  {
-    "team": "Nevada",
-    "sagarin_name": "Nevada",
-    "sagarin_rating": 58.81,
-    "predictor": 57.93,
-    "sagarin_rank": 107
+    "sagarin_rating": 59.84,
+    "predictor": 58.34,
+    "sagarin_rank": 103
   },
   {
     "team": "Wyoming",
     "sagarin_name": "Wyoming",
-    "sagarin_rating": 58.8,
-    "predictor": 56.9,
-    "sagarin_rank": 108
-  },
-  {
-    "team": "UAB",
-    "sagarin_name": "UAB",
-    "sagarin_rating": 58.29,
-    "predictor": 56.75,
-    "sagarin_rank": 109
+    "sagarin_rating": 58.3,
+    "predictor": 56.74,
+    "sagarin_rank": 104
   },
   {
     "team": "South Alabama",
     "sagarin_name": "South Alabama",
-    "sagarin_rating": 58.0,
-    "predictor": 56.69,
-    "sagarin_rank": 110
+    "sagarin_rating": 58.15,
+    "predictor": 56.75,
+    "sagarin_rank": 105
+  },
+  {
+    "team": "Tulane",
+    "sagarin_name": "Tulane",
+    "sagarin_rating": 57.91,
+    "predictor": 56.49,
+    "sagarin_rank": 107
+  },
+  {
+    "team": "East Carolina",
+    "sagarin_name": "East Carolina",
+    "sagarin_rating": 57.64,
+    "predictor": 56.75,
+    "sagarin_rank": 108
   },
   {
     "team": "Buffalo",
     "sagarin_name": "Buffalo",
-    "sagarin_rating": 57.93,
-    "predictor": 55.27,
+    "sagarin_rating": 57.52,
+    "predictor": 54.88,
+    "sagarin_rank": 109
+  },
+  {
+    "team": "Delaware",
+    "sagarin_name": "Delaware",
+    "sagarin_rating": 57.45,
+    "predictor": 56.36,
+    "sagarin_rank": 110
+  },
+  {
+    "team": "UAB",
+    "sagarin_name": "UAB",
+    "sagarin_rating": 57.42,
+    "predictor": 56.03,
     "sagarin_rank": 111
   },
   {
     "team": "Kennesaw State",
     "sagarin_name": "Kennesaw State",
-    "sagarin_rating": 57.14,
-    "predictor": 56.12,
+    "sagarin_rating": 57.38,
+    "predictor": 56.14,
     "sagarin_rank": 112
   },
   {
     "team": "Georgia State",
     "sagarin_name": "Georgia State",
-    "sagarin_rating": 56.86,
-    "predictor": 55.88,
+    "sagarin_rating": 57.0,
+    "predictor": 56.14,
     "sagarin_rank": 113
   },
   {
-    "team": "Hawai'i",
-    "sagarin_name": "Hawai'i",
-    "sagarin_rating": 56.12,
-    "predictor": 56.33,
-    "sagarin_rank": 116
+    "team": "Nevada",
+    "sagarin_name": "Nevada",
+    "sagarin_rating": 56.91,
+    "predictor": 56.11,
+    "sagarin_rank": 114
   },
   {
     "team": "Ohio",
     "sagarin_name": "Ohio",
-    "sagarin_rating": 55.98,
-    "predictor": 55.04,
+    "sagarin_rating": 56.34,
+    "predictor": 55.47,
     "sagarin_rank": 117
   },
   {
     "team": "App State",
     "sagarin_name": "Appalachian State",
-    "sagarin_rating": 55.51,
-    "predictor": 54.51,
+    "sagarin_rating": 55.02,
+    "predictor": 54.11,
     "sagarin_rank": 119
-  },
-  {
-    "team": "Coastal Carolina",
-    "sagarin_name": "Coastal Carolina",
-    "sagarin_rating": 55.0,
-    "predictor": 54.33,
-    "sagarin_rank": 121
-  },
-  {
-    "team": "San Jos\u00e9 State",
-    "sagarin_name": "San Jose State",
-    "sagarin_rating": 54.68,
-    "predictor": 53.97,
-    "sagarin_rank": 123
   },
   {
     "team": "Central Michigan",
     "sagarin_name": "Central Michigan",
+    "sagarin_rating": 54.87,
+    "predictor": 53.71,
+    "sagarin_rank": 120
+  },
+  {
+    "team": "San Jos\u00e9 State",
+    "sagarin_name": "San Jose State",
     "sagarin_rating": 54.56,
-    "predictor": 53.69,
+    "predictor": 54.08,
+    "sagarin_rank": 123
+  },
+  {
+    "team": "Hawai'i",
+    "sagarin_name": "Hawai'i",
+    "sagarin_rating": 54.52,
+    "predictor": 54.64,
     "sagarin_rank": 124
   },
   {
-    "team": "Old Dominion",
-    "sagarin_name": "Old Dominion",
-    "sagarin_rating": 53.99,
-    "predictor": 53.02,
+    "team": "Middle Tennessee",
+    "sagarin_name": "Middle Tennessee",
+    "sagarin_rating": 54.14,
+    "predictor": 51.85,
     "sagarin_rank": 125
   },
   {
     "team": "Marshall",
     "sagarin_name": "Marshall",
-    "sagarin_rating": 53.53,
-    "predictor": 51.62,
+    "sagarin_rating": 54.11,
+    "predictor": 51.96,
     "sagarin_rank": 126
-  },
-  {
-    "team": "Middle Tennessee",
-    "sagarin_name": "Middle Tennessee",
-    "sagarin_rating": 53.37,
-    "predictor": 51.17,
-    "sagarin_rank": 129
-  },
-  {
-    "team": "Western Kentucky",
-    "sagarin_name": "Western Kentucky",
-    "sagarin_rating": 53.18,
-    "predictor": 52.47,
-    "sagarin_rank": 131
-  },
-  {
-    "team": "Florida International",
-    "sagarin_name": "Fla. International",
-    "sagarin_rating": 52.67,
-    "predictor": 51.43,
-    "sagarin_rank": 133
-  },
-  {
-    "team": "Arkansas State",
-    "sagarin_name": "Arkansas State",
-    "sagarin_rating": 52.52,
-    "predictor": 51.55,
-    "sagarin_rank": 135
-  },
-  {
-    "team": "Colorado State",
-    "sagarin_name": "Colorado State",
-    "sagarin_rating": 52.46,
-    "predictor": 50.29,
-    "sagarin_rank": 136
-  },
-  {
-    "team": "Rice",
-    "sagarin_name": "Rice",
-    "sagarin_rating": 52.37,
-    "predictor": 52.0,
-    "sagarin_rank": 138
-  },
-  {
-    "team": "Missouri State",
-    "sagarin_name": "Missouri State",
-    "sagarin_rating": 52.07,
-    "predictor": 51.01,
-    "sagarin_rank": 139
   },
   {
     "team": "Temple",
     "sagarin_name": "Temple",
-    "sagarin_rating": 51.34,
-    "predictor": 51.98,
-    "sagarin_rank": 142
+    "sagarin_rating": 53.4,
+    "predictor": 53.47,
+    "sagarin_rank": 128
   },
   {
-    "team": "Troy",
-    "sagarin_name": "Troy",
-    "sagarin_rating": 50.94,
-    "predictor": 50.54,
-    "sagarin_rank": 143
+    "team": "Arkansas State",
+    "sagarin_name": "Arkansas State",
+    "sagarin_rating": 53.22,
+    "predictor": 51.86,
+    "sagarin_rank": 129
   },
   {
-    "team": "Eastern Michigan",
-    "sagarin_name": "Eastern Michigan",
-    "sagarin_rating": 50.05,
-    "predictor": 49.14,
-    "sagarin_rank": 146
+    "team": "Florida International",
+    "sagarin_name": "Fla. International",
+    "sagarin_rating": 52.89,
+    "predictor": 51.6,
+    "sagarin_rank": 132
   },
   {
-    "team": "New Mexico State",
-    "sagarin_name": "New Mexico State",
-    "sagarin_rating": 49.29,
-    "predictor": 48.66,
-    "sagarin_rank": 149
+    "team": "Western Kentucky",
+    "sagarin_name": "Western Kentucky",
+    "sagarin_rating": 52.89,
+    "predictor": 52.37,
+    "sagarin_rank": 133
   },
   {
-    "team": "Bowling Green",
-    "sagarin_name": "Bowling Green",
-    "sagarin_rating": 49.16,
-    "predictor": 48.37,
-    "sagarin_rank": 150
+    "team": "Colorado State",
+    "sagarin_name": "Colorado State",
+    "sagarin_rating": 52.7,
+    "predictor": 50.66,
+    "sagarin_rank": 134
+  },
+  {
+    "team": "Coastal Carolina",
+    "sagarin_name": "Coastal Carolina",
+    "sagarin_rating": 51.83,
+    "predictor": 50.58,
+    "sagarin_rank": 138
   },
   {
     "team": "Southern Miss",
     "sagarin_name": "Southern Miss",
-    "sagarin_rating": 49.01,
-    "predictor": 48.09,
-    "sagarin_rank": 151
+    "sagarin_rating": 51.32,
+    "predictor": 49.95,
+    "sagarin_rank": 140
+  },
+  {
+    "team": "Old Dominion",
+    "sagarin_name": "Old Dominion",
+    "sagarin_rating": 51.27,
+    "predictor": 50.64,
+    "sagarin_rank": 141
+  },
+  {
+    "team": "Missouri State",
+    "sagarin_name": "Missouri State",
+    "sagarin_rating": 51.24,
+    "predictor": 50.25,
+    "sagarin_rank": 142
+  },
+  {
+    "team": "Rice",
+    "sagarin_name": "Rice",
+    "sagarin_rating": 51.24,
+    "predictor": 51.22,
+    "sagarin_rank": 143
+  },
+  {
+    "team": "Troy",
+    "sagarin_name": "Troy",
+    "sagarin_rating": 50.06,
+    "predictor": 49.87,
+    "sagarin_rank": 145
+  },
+  {
+    "team": "Eastern Michigan",
+    "sagarin_name": "Eastern Michigan",
+    "sagarin_rating": 49.84,
+    "predictor": 48.88,
+    "sagarin_rank": 146
+  },
+  {
+    "team": "Bowling Green",
+    "sagarin_name": "Bowling Green",
+    "sagarin_rating": 48.36,
+    "predictor": 47.83,
+    "sagarin_rank": 150
+  },
+  {
+    "team": "New Mexico State",
+    "sagarin_name": "New Mexico State",
+    "sagarin_rating": 48.19,
+    "predictor": 47.53,
+    "sagarin_rank": 152
   },
   {
     "team": "Massachusetts",
     "sagarin_name": "Massachusetts",
-    "sagarin_rating": 47.16,
-    "predictor": 45.98,
-    "sagarin_rank": 156
-  },
-  {
-    "team": "UL Monroe",
-    "sagarin_name": "LouisianaMonroe(ULM)",
-    "sagarin_rating": 46.5,
-    "predictor": 45.22,
-    "sagarin_rank": 160
-  },
-  {
-    "team": "Northern Illinois",
-    "sagarin_name": "Northern Illinois",
-    "sagarin_rating": 46.21,
-    "predictor": 46.07,
-    "sagarin_rank": 163
-  },
-  {
-    "team": "Ball State",
-    "sagarin_name": "Ball State",
-    "sagarin_rating": 46.17,
-    "predictor": 45.18,
-    "sagarin_rank": 165
+    "sagarin_rating": 48.15,
+    "predictor": 46.58,
+    "sagarin_rank": 153
   },
   {
     "team": "Charlotte",
     "sagarin_name": "Charlotte",
-    "sagarin_rating": 45.47,
-    "predictor": 43.96,
-    "sagarin_rank": 168
+    "sagarin_rating": 46.42,
+    "predictor": 44.9,
+    "sagarin_rank": 160
+  },
+  {
+    "team": "Ball State",
+    "sagarin_name": "Ball State",
+    "sagarin_rating": 46.26,
+    "predictor": 45.5,
+    "sagarin_rank": 161
+  },
+  {
+    "team": "Northern Illinois",
+    "sagarin_name": "Northern Illinois",
+    "sagarin_rating": 46.07,
+    "predictor": 45.83,
+    "sagarin_rank": 164
+  },
+  {
+    "team": "UL Monroe",
+    "sagarin_name": "LouisianaMonroe(ULM)",
+    "sagarin_rating": 45.59,
+    "predictor": 44.56,
+    "sagarin_rank": 166
   },
   {
     "team": "Akron",
     "sagarin_name": "Akron",
-    "sagarin_rating": 43.94,
-    "predictor": 44.02,
+    "sagarin_rating": 44.37,
+    "predictor": 44.29,
+    "sagarin_rank": 169
+  },
+  {
+    "team": "Kent State",
+    "sagarin_name": "Kent State",
+    "sagarin_rating": 43.87,
+    "predictor": 42.93,
     "sagarin_rank": 171
   },
   {
     "team": "Sam Houston",
     "sagarin_name": "Sam Houston State",
-    "sagarin_rating": 43.69,
-    "predictor": 43.98,
-    "sagarin_rank": 173
-  },
-  {
-    "team": "Kent State",
-    "sagarin_name": "Kent State",
-    "sagarin_rating": 43.33,
-    "predictor": 42.47,
-    "sagarin_rank": 176
+    "sagarin_rating": 43.5,
+    "predictor": 43.66,
+    "sagarin_rank": 174
   },
   {
     "team": "UTEP",
     "sagarin_name": "UTEP",
-    "sagarin_rating": 42.35,
-    "predictor": 41.68,
-    "sagarin_rank": 182
+    "sagarin_rating": 41.82,
+    "predictor": 41.11,
+    "sagarin_rank": 185
   },
   {
     "team": "Sacramento State",
     "sagarin_name": "Sacramento State",
-    "sagarin_rating": 40.04,
-    "predictor": 39.23,
-    "sagarin_rank": 198
+    "sagarin_rating": 41.5,
+    "predictor": 40.39,
+    "sagarin_rank": 188
   }
 ]
