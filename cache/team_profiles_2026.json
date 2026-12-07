@@ -31,45 +31,33 @@
     "qb_room": [
       {
         "name": "Kemper Hodges",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Josh Johnson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Maguire Martin",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Evan Medders",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Cam Reddick",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Howard Fisher IV",
-        "pos": "QB",
         "class": "",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       }
     ],
     "key_transfers_in": [],
@@ -111,38 +99,28 @@
     "qb_room": [
       {
         "name": "Reese Poffenbarger",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Johnny Brookhart",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Brayden Roggow",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Semaj Beals",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Cibastian Broughton",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -203,38 +181,28 @@
     "qb_room": [
       {
         "name": "Austin Mack",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "John Cooper",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Keelon Russell",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "John Gazzaniga",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Tayden-Evan Kaawa",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -296,38 +264,28 @@
     "qb_room": [
       {
         "name": "Malachi Singleton",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Tommy Ulatowski",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Henry Hasselbeck",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Gregory Fee",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Bronzden Chaffin",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -386,38 +344,28 @@
     "qb_room": [
       {
         "name": "Noah Fifita",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Mason Bray",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Sawyer Anderson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Luke Haugo",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Oscar Rios",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       }
     ],
     "key_transfers_in": [
@@ -479,31 +427,23 @@
     "qb_room": [
       {
         "name": "Mikey Keene",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Cutter Boley",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Cameron Dyer",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Jake Fette",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       }
     ],
     "key_transfers_in": [
@@ -564,31 +504,23 @@
     "qb_room": [
       {
         "name": "Braeden Fuller",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "KJ Jackson",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "AJ Hill",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Hank Hendrix",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -649,38 +581,28 @@
     "qb_room": [
       {
         "name": "Ethan Crawford",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Drew Dickey",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Trey Owens",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Jeremy St-Hilaire",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Mason Schubert",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "20",
-        "active": true
+        "jersey": "20"
       }
     ],
     "key_transfers_in": [
@@ -740,31 +662,23 @@
     "qb_room": [
       {
         "name": "Cale Hellums",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Bryson Luter",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Santiago Fernandez",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Andrew Heidel",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [],
@@ -805,45 +719,33 @@
     "qb_room": [
       {
         "name": "Byrum Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "John Colvin",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Locklan Hewlett",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Tristan Ti'a",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Will Myers",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Rhys Brush",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -903,31 +805,23 @@
     "qb_room": [
       {
         "name": "Treyson Bourguet",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "John Sanders",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Bear Bachmeier",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "47",
-        "active": true
+        "jersey": "47"
       },
       {
         "name": "Owen Geilman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -989,31 +883,23 @@
     "qb_room": [
       {
         "name": "Keldric Luster",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Tyler Mizzell",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Bodie Derrer",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Mason Atkins",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -1075,38 +961,28 @@
     "qb_room": [
       {
         "name": "Cade Tessier",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "DJ Lagway",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Nate Bennett",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Edward Griffin",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Quinn Murphy",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -1166,31 +1042,23 @@
     "qb_room": [
       {
         "name": "Maddux Madsen",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Max Cutforth",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Cash Herrera",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jackson Taylor",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -1252,38 +1120,28 @@
     "qb_room": [
       {
         "name": "Enzo Arjona",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Mason McKenzie",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jake Coniglio",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Femi Babalola",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Anthony Coellner",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -1344,45 +1202,33 @@
     "qb_room": [
       {
         "name": "Austin Novosad",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Jay Kastantin",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Hunter Najm",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jarin Mock",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Caleb Moyer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Dylan Dreasky",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -1444,31 +1290,23 @@
     "qb_room": [
       {
         "name": "Mason Cumbie",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Elijah Holmes",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Qur'An McNeill",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Jake Forburger",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -1529,45 +1367,33 @@
     "qb_room": [
       {
         "name": "Jackson Brousseau",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "EJ Caminong",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Jaron-Keawe Sagapolutele",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Dominic Ingrassia",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Alonzo Esparza",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Nainoa Lopes",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -1629,38 +1455,28 @@
     "qb_room": [
       {
         "name": "Angel Flores",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Marcus Beamon",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jadyn Glasser",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Daniel Gomez",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Geno Seets",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -1777,45 +1593,33 @@
     "qb_room": [
       {
         "name": "JC French IV",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Liam O'Brien",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Will Kocher",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Samaj Jones",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "JJ Miller",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "22",
-        "active": true
+        "jersey": "22"
       },
       {
         "name": "Brooks Goodman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -1875,38 +1679,28 @@
     "qb_room": [
       {
         "name": "Colson Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Trent Pearman",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Chris Denson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Tait Reynolds",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Brock Bradley",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       }
     ],
     "key_transfers_in": [
@@ -1968,38 +1762,28 @@
     "qb_room": [
       {
         "name": "Tre Guerra",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Trever Jackson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Deuce Bailey",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Osiris Lopez",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Luke McBride",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -2060,24 +1844,18 @@
     "qb_room": [
       {
         "name": "Dominiq Ponder",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Julian Lewis",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Kaneal Sweetwyne",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -2139,45 +1917,33 @@
     "qb_room": [
       {
         "name": "Tommy Poholsky",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Darius Curry",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "K'saan Farrar",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Hauss Hejny",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Darnell Kelly",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Carter Emanuel",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -2238,45 +2004,33 @@
     "qb_room": [
       {
         "name": "Nick Minicucci",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Riley Trujillo",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Braden Streeter",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "EJ Archield Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Tyler Bell",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Sean Sutherland",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -2337,45 +2091,33 @@
     "qb_room": [
       {
         "name": "Walker Eget",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Ari Patu",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Blaine Hipa",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Dan Mahan",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Terry Walker III",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Lawrence Gardner",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -2437,31 +2179,23 @@
     "qb_room": [
       {
         "name": "Mitch Griffis",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Cole Hodge",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Daulton Phalines",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Trey Burke",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -2520,38 +2254,28 @@
     "qb_room": [
       {
         "name": "Noah Kim",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Brogan McCaughey",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jace Stuckey",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Bryce Button",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Nick Kinsey",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -2611,24 +2335,18 @@
     "qb_room": [
       {
         "name": "Aaron Philo",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Tramell Jones Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Will Griffin",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -2688,24 +2406,18 @@
     "qb_room": [
       {
         "name": "Drew Devillier",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Jordan Magwood",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Jeremiah Daoud",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -2767,38 +2479,28 @@
     "qb_room": [
       {
         "name": "Zach Marker",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Zachary Waters",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "JJ Kohl",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "DJ Alexander",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Matt Ivaldi",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "20",
-        "active": true
+        "jersey": "20"
       }
     ],
     "key_transfers_in": [
@@ -2859,45 +2561,33 @@
     "qb_room": [
       {
         "name": "Dean DeNobile",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Michael Grant",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Ashton Daniels",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Malachi Marshall",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Kevin Sperry",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Jaden O'Neal",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -2957,38 +2647,28 @@
     "qb_room": [
       {
         "name": "Jayden Mandal",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Khristian Martin",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Jacob Chambers",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Jonathan Craft",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Deagan Rose",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -3048,45 +2728,33 @@
     "qb_room": [
       {
         "name": "Ryan Puglisi",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Colter Ginn",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Ryan Montgomery",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Hezekiah Millender",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Jake Bobo",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "25",
-        "active": true
+        "jersey": "25"
       },
       {
         "name": "Bryson Beaver",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -3148,38 +2816,28 @@
     "qb_room": [
       {
         "name": "Max Johnson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Turner Helton",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Weston Bryan",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Charlie Johnston",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Harrison Faulkner Jr.",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -3240,38 +2898,28 @@
     "qb_room": [
       {
         "name": "Ayden Pereira",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Cameran Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Jadon Olafsson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "TJ Stanley",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Gavin Nuckolls",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -3333,38 +2981,28 @@
     "qb_room": [
       {
         "name": "Ben Guthrie",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Graham Knowles",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Alberto Mendoza",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Grady Adamson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Cole Bergeron",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -3425,31 +3063,23 @@
     "qb_room": [
       {
         "name": "Isaac Jaramilla-Phe",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Micah Alejado",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Bjorn Jurgensen",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Hazyn Botelho",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -3510,38 +3140,28 @@
     "qb_room": [
       {
         "name": "Jake Sock",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Luke Carney",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Keisean Henderson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Canon Toon",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Ryan Smith",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -3603,31 +3223,23 @@
     "qb_room": [
       {
         "name": "Katin Houser",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Carson Boyd",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Michael Clayton II",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Dane Eisenmenger",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -3688,31 +3300,23 @@
     "qb_room": [
       {
         "name": "Josh Hoover",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jacob Bell",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Maverick Geske",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Tyler Cherry",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -3773,38 +3377,28 @@
     "qb_room": [
       {
         "name": "Hank Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Jeremy Hecklinski",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jimmy Sullivan",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Ryan Fitzgerald",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Tradon Bessinger",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       }
     ],
     "key_transfers_in": [
@@ -3866,38 +3460,28 @@
     "qb_room": [
       {
         "name": "Jaylen Raynor",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Wyatt Bohm",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Connor Moberly",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Zane Flores",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Hudson Kurland",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -3957,38 +3541,28 @@
     "qb_room": [
       {
         "name": "Caden Creel",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Kadyn Palmer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Jack Moran",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Noah Lee",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Donovan Moorhead",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -4050,31 +3624,23 @@
     "qb_room": [
       {
         "name": "Camden Coleman",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "JC Evans",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Arrington Maiden",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Tanner Vibabul",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -4135,45 +3701,33 @@
     "qb_room": [
       {
         "name": "Chase Jenkins",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Cole Ballard",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Isaiah Marshall",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Jaylen Mason",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Braylen Rooney",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Connor Hanika",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "20",
-        "active": true
+        "jersey": "20"
       }
     ],
     "key_transfers_in": [
@@ -4233,31 +3787,23 @@
     "qb_room": [
       {
         "name": "Avery Johnson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Jacob Knuth",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Blake Barnett",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Dillon Duff",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       }
     ],
     "key_transfers_in": [
@@ -4319,31 +3865,23 @@
     "qb_room": [
       {
         "name": "Rickie Collins",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Landon Varnes",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Jamarcus Harrison",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Julian Lapene",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -4404,38 +3942,28 @@
     "qb_room": [
       {
         "name": "Dru DeShields",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Nolan Good",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Deante Ruffin",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Gavin Peeps",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Cole Miller",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -4497,52 +4025,38 @@
     "qb_room": [
       {
         "name": "Kenny Minchey",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Carson Cruver",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "JacQai Long",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Brennen Ward",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Matt Ponatoski",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "William Drakeford Jr.",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Kendall Tambling",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "82",
-        "active": true
+        "jersey": "82"
       }
     ],
     "key_transfers_in": [
@@ -4604,38 +4118,28 @@
     "qb_room": [
       {
         "name": "Kaden Martin",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Sam Leavitt",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Landen Clark",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Husan Longstreet",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Cayden Jones",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "21",
-        "active": true
+        "jersey": "21"
       }
     ],
     "key_transfers_in": [
@@ -4696,31 +4200,23 @@
     "qb_room": [
       {
         "name": "Jaylen Henderson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Ethan Vasko",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Deshawn Purdie",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Jachin Davis",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -4781,31 +4277,23 @@
     "qb_room": [
       {
         "name": "Daniel Beale",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Sam Altmann",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Coleman Carter",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Alex Munoz",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -4864,31 +4352,23 @@
     "qb_room": [
       {
         "name": "Trey Kukuk",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Blake Baker",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Jackson Bradley",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Michael Kirby",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -4949,24 +4429,18 @@
     "qb_room": [
       {
         "name": "Lincoln Kienholz",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Briggs Cherry",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Mason Fields",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -5024,31 +4498,23 @@
     "qb_room": [
       {
         "name": "Zion Turner",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Carlos Del Rio-Wilson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Koi Fagan",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Dylan Barber",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -5108,31 +4574,23 @@
     "qb_room": [
       {
         "name": "Jack Capaldi",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "22",
-        "active": true
+        "jersey": "22"
       },
       {
         "name": "Max Lawrence",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "23",
-        "active": true
+        "jersey": "23"
       },
       {
         "name": "Malik Washington",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Nathan Bernhard",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -5194,38 +4652,28 @@
     "qb_room": [
       {
         "name": "William Watson III",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Will Perry",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Ty McCutcheon",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Logan Inagawa",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Aedan McCarthy",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -5287,31 +4735,23 @@
     "qb_room": [
       {
         "name": "Marcus Stokes",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Air Noland",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Denzel Gardner",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Gavin Owens",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -5372,45 +4812,33 @@
     "qb_room": [
       {
         "name": "Darian Mensah",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Joe Borchers",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Judd Anderson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Luke Nickel",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Dereon Coleman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Vinny Gonzalez",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -5472,38 +4900,28 @@
     "qb_room": [
       {
         "name": "Caleb Heavner",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Thomas Gotkowski",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Drew Bellisari",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "David McComb",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Luke Berry",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -5563,24 +4981,18 @@
     "qb_room": [
       {
         "name": "Brayden Fowler-Nicolosi",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Chase Herbstreit",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Tommy Carr",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -5642,38 +5054,28 @@
     "qb_room": [
       {
         "name": "Cam Fancher",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Alessio Milivojevic",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Kayd Coffman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Leo Hannan",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Peyton Babbitt",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "23",
-        "active": true
+        "jersey": "23"
       }
     ],
     "key_transfers_in": [
@@ -5734,38 +5136,28 @@
     "qb_room": [
       {
         "name": "Peter Costelli",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Roman Gagliano",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Mason Mallory",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Peter Grandjean",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Stanley Anderson-Lofton",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -5824,38 +5216,28 @@
     "qb_room": [
       {
         "name": "Max Shikenjanski",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Drake Lindsey",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Michael Merdinger",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Owen Lansu",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Brady Palmer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -5916,38 +5298,28 @@
     "qb_room": [
       {
         "name": "AJ Swann",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Jaden Rashada",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Kamario Taylor",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Brodie McWhorter",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Parker Puckett",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -6008,31 +5380,23 @@
     "qb_room": [
       {
         "name": "Nick Evers",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Austin Simmons",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Brett Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Gavin Sidwar",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       }
     ],
     "key_transfers_in": [
@@ -6093,38 +5457,28 @@
     "qb_room": [
       {
         "name": "Henry Belin IV",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Skyler Locklear",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Eian Finkley",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Elijah Leonard",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Brett Ottensmeyer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -6185,17 +5539,13 @@
     "qb_room": [
       {
         "name": "Tad Hudson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "CJ Bailey",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -6257,45 +5607,33 @@
     "qb_room": [
       {
         "name": "Jackson Gutierrez",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Ryan Brass",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Michael Dove",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Brady Carmical",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Maverick Chance",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Evan Blouir",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [],
@@ -6336,24 +5674,18 @@
     "qb_room": [
       {
         "name": "Anthony Colandrea",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Daniel Kaelin",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "TJ Lateef",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -6413,31 +5745,23 @@
     "qb_room": [
       {
         "name": "AJ Bianco",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Luke Duncan",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Carter Jones",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Reeve Slone",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       }
     ],
     "key_transfers_in": [
@@ -6498,45 +5822,33 @@
     "qb_room": [
       {
         "name": "Jack Layne",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "James Laubstein",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Gabriel Motschenbacher",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Luke Moga",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Toa Fa'avae",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Cade Mitchell",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -6598,38 +5910,28 @@
     "qb_room": [
       {
         "name": "Trey Hedden",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Adam Damante",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Parker Stofa",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Kalani McLeod",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Trey Arnold",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -6689,45 +5991,33 @@
     "qb_room": [
       {
         "name": "Billy Edwards Jr.",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Miles O'Neill",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "DJ Mazzone",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Andres Miyares Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Travis Burgess",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Au'Tori Newkirk",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       }
     ],
     "key_transfers_in": [
@@ -6784,38 +6074,28 @@
     "qb_room": [
       {
         "name": "Nathan Hayes",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Trey Drake",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Preston Brown",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "0",
-        "active": true
+        "jersey": "0"
       },
       {
         "name": "Zander Smith",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Henry Nelson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -6877,24 +6157,23 @@
     "qb_room": [
       {
         "name": "Tayven Jackson",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
+      },
+      {
+        "name": "James Tyre",
+        "class": "Senior",
+        "jersey": "16"
       },
       {
         "name": "Chaston Ditta",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Chris Jimerson Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -6956,52 +6235,38 @@
     "qb_room": [
       {
         "name": "Jalen Macon",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Ean Hamric",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Taron Dickens",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Brady Davidson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Bryshawn Brown",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Asa Johnson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Cole Latimer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -7062,45 +6327,33 @@
     "qb_room": [
       {
         "name": "Aidan Chiles",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "0",
-        "active": true
+        "jersey": "0"
       },
       {
         "name": "Gavin Frakes",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Nicco Marchiol",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Aidan Gray",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Ryan Boe",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Johnny O'Brien",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       }
     ],
     "key_transfers_in": [
@@ -7159,31 +6412,23 @@
     "qb_room": [
       {
         "name": "CJ Carr",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Blake Hebert",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Teddy Jarrard",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Noah Grubbs",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       }
     ],
     "key_transfers_in": [
@@ -7245,38 +6490,28 @@
     "qb_room": [
       {
         "name": "Nick Poulos",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Matt Vezza",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Matthew Papas",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Hype Grand",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Levi Davis",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       }
     ],
     "key_transfers_in": [
@@ -7335,31 +6570,23 @@
     "qb_room": [
       {
         "name": "Justyn Martin",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Julian Sayin",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Brady Geibel",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Luke Fahey",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -7419,31 +6646,23 @@
     "qb_room": [
       {
         "name": "John Mateer",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Whitt Newbauer",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Bowe Bentley",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Jett Niu",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -7505,24 +6724,18 @@
     "qb_room": [
       {
         "name": "Grant Jordan",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Drew Mestemaker",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Luke Tepas",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -7584,38 +6797,28 @@
     "qb_room": [
       {
         "name": "Jaxon Potter",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Quinn Henicle",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Ryan Huff",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Brooklyn Nace",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Landen Abernethy",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -7675,45 +6878,33 @@
     "qb_room": [
       {
         "name": "Trinidad Chambliss",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Walker Howard",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "George Hamsley",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "AJ Maddox",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Jack Patterson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Deuce Knight",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       }
     ],
     "key_transfers_in": [
@@ -7774,45 +6965,33 @@
     "qb_room": [
       {
         "name": "Dante Moore",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Brock Thomas",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Dylan Raiola",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Ryder Hayes",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Akili Smith Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "TC Manumaleuna",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -7873,38 +7052,28 @@
     "qb_room": [
       {
         "name": "Maalik Murphy",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Brady Jones",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Braden Atkinson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Danny Leary",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Isaiah Arriaza",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -7966,45 +7135,33 @@
     "qb_room": [
       {
         "name": "Rocco Becht",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Connor Barry",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jack Lambert",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Alex Manske",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Kase Evans",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Peyton Falzone",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -8064,45 +7221,33 @@
     "qb_room": [
       {
         "name": "Holden Geriner",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Mason Heintschel",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Beau Jackson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Angelo Renda",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Corey Dailey",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Davin Friedman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -8163,38 +7308,28 @@
     "qb_room": [
       {
         "name": "Bennett Meredith",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Ryan Browne",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Evans Chuba",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Garyt Odom",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Corin Berry",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -8255,38 +7390,28 @@
     "qb_room": [
       {
         "name": "Jacurri Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Lucas Scheerhorn",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Gael Ochoa",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Ayden Wilhelm",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Patrick Crayton Jr.",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -8347,17 +7472,13 @@
     "qb_room": [
       {
         "name": "Dylan Lonergan",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Sean Ashenfelder",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       }
     ],
     "key_transfers_in": [
@@ -8418,38 +7539,28 @@
     "qb_room": [
       {
         "name": "Kevin Jennings",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Charlie Fiser",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Mabrey Mettauer",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "28",
-        "active": true
+        "jersey": "28"
       },
       {
         "name": "Ty Hawkins",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Cole Leinart",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -8511,38 +7622,28 @@
     "qb_room": [
       {
         "name": "Jackson Sharman",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Carson Conklin",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Brian Salazar Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Jaylen Patterson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Liam Meeker",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -8602,38 +7703,28 @@
     "qb_room": [
       {
         "name": "DJ Bailey",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Landyn Locke",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Brett Holloway",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Mason Holtzclaw",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Shaan Patel",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -8692,31 +7783,23 @@
     "qb_room": [
       {
         "name": "Jayden Denegal",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Stone Saunders",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Draiden Trudeau",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Brady Campbell",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "41",
-        "active": true
+        "jersey": "41"
       }
     ],
     "key_transfers_in": [
@@ -8778,31 +7861,23 @@
     "qb_room": [
       {
         "name": "Luke Weaver",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "CJ Lee",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Daniel Rolovich",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Robert McDaniel",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       }
     ],
     "key_transfers_in": [
@@ -8863,38 +7938,28 @@
     "qb_room": [
       {
         "name": "Bishop Davenport",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Jared Hollins",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Jerry Horne",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Taylor Jacobs Jr.",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Aaden Shamburger",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -8954,38 +8019,28 @@
     "qb_room": [
       {
         "name": "Lucian Anderson III",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "LaNorris Sellers",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Jimmy Francis",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "25",
-        "active": true
+        "jersey": "25"
       },
       {
         "name": "Landon Duckworth",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Brandon Cunningham",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -9047,24 +8102,18 @@
     "qb_room": [
       {
         "name": "KJ Cooper",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jayden Bradford",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Luke Kromenhoek",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -9126,31 +8175,23 @@
     "qb_room": [
       {
         "name": "Ethan Hampton",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Landry Lyddy",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Hugh Price",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Maddox McCrory",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -9211,38 +8252,28 @@
     "qb_room": [
       {
         "name": "Charlie Mirer",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Dylan Rizk",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Luke Levitt",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "25",
-        "active": true
+        "jersey": "25"
       },
       {
         "name": "Michael Mitchell Jr.",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Devin Mignery",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "27",
-        "active": true
+        "jersey": "27"
       }
     ],
     "key_transfers_in": [
@@ -9304,52 +8335,38 @@
     "qb_room": [
       {
         "name": "Steve Angeli",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Amari Odom",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Malachi Nelson",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Danny Lauter",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "21",
-        "active": true
+        "jersey": "21"
       },
       {
         "name": "Joseph Filardi",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Rich Belin",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Zaid Lott",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       }
     ],
     "key_transfers_in": [
@@ -9410,38 +8427,28 @@
     "qb_room": [
       {
         "name": "Jaden Craig",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Adam Schobel",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "David Potter",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Jayden Maples",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Jack Daulton",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       }
     ],
     "key_transfers_in": [
@@ -9503,45 +8510,33 @@
     "qb_room": [
       {
         "name": "Ajani Sheppard",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Jaxon Smolik",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Camren Boykin",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Brody Norman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Brady Palmer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Lamar Best",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -9602,31 +8597,23 @@
     "qb_room": [
       {
         "name": "Ryan Staub",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Faizon Brandon",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "George MacIntyre",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Mason Phillips",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -9686,38 +8673,28 @@
     "qb_room": [
       {
         "name": "Arch Manning",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "MJ Morris",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "KJ Lacey",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Luke Dunham",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "25",
-        "active": true
+        "jersey": "25"
       },
       {
         "name": "Dia Bell",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       }
     ],
     "key_transfers_in": [
@@ -9778,38 +8755,28 @@
     "qb_room": [
       {
         "name": "Marcel Reed",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Paxton Land",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       },
       {
         "name": "Brady Hart",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Eli Morcos",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Helaman Casuga",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -9869,31 +8836,23 @@
     "qb_room": [
       {
         "name": "Stone Walker",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Brad Jackson",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Shaker Reisig",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Gavin Parkhurst",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -9954,45 +8913,33 @@
     "qb_room": [
       {
         "name": "Thomas Castellanos",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Kirk Francis",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Will Hammond",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Lloyd Jones III",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Holden Phillips",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Stephen Cannon",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       }
     ],
     "key_transfers_in": [
@@ -10054,31 +9001,23 @@
     "qb_room": [
       {
         "name": "John Alan Richter",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Khamoni Robinson",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Jake DeHaan",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Walter Moses",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -10194,45 +9133,33 @@
     "qb_room": [
       {
         "name": "Zeon Chriss-Gremillion",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Kadin Semonza",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Dagan Bruno",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Jay Beamon",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Cade Scott",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Trace Johnson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       }
     ],
     "key_transfers_in": [
@@ -10293,45 +9220,33 @@
     "qb_room": [
       {
         "name": "Baylor Hayes",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Kyden Barker",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Connor Dantzler",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Kincayde Eng",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Andrew Alford",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Barrett Mullen",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -10392,31 +9307,23 @@
     "qb_room": [
       {
         "name": "Ryder Burton",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Adrian Posse",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Nate Rogers",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Cam Jennings",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -10478,38 +9385,28 @@
     "qb_room": [
       {
         "name": "Keyone Jenkins",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Alonza Barnett III",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Kaleb Annett",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Rocco Marriott",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Dante Carr",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -10569,38 +9466,28 @@
     "qb_room": [
       {
         "name": "Nico Iamaleava",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Ty Dieffenbach",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Madden Iamaleava",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Colton Gumino",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "DJ Bordeaux",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       }
     ],
     "key_transfers_in": [
@@ -10662,38 +9549,28 @@
     "qb_room": [
       {
         "name": "Tucker McDonald",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Jake Merklinger",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Kalieb Osborne",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Tyler Smith",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Bo Polston",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -10754,38 +9631,28 @@
     "qb_room": [
       {
         "name": "Landon Graves",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Aidan Armenta",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Ty Purdy",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Austin Carlisle",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Bryson Kimbrough",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -10846,31 +9713,23 @@
     "qb_room": [
       {
         "name": "Alex Orji",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Jackson Arnold",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Sebastian Circo",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Derek Garcia",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -10929,38 +9788,28 @@
     "qb_room": [
       {
         "name": "Sam Huard",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Jayden Maiava",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Will Doherty",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "29",
-        "active": true
+        "jersey": "29"
       },
       {
         "name": "Alex Medyn",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "21",
-        "active": true
+        "jersey": "21"
       },
       {
         "name": "James Johnson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "28",
-        "active": true
+        "jersey": "28"
       }
     ],
     "key_transfers_in": [
@@ -11022,24 +9871,18 @@
     "qb_room": [
       {
         "name": "EJ Colson Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Raymond Moore III",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Braesen Leon",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -11100,31 +9943,23 @@
     "qb_room": [
       {
         "name": "Owen McCown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Brandon Tennison",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Max Gerlich",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Maguire Gasperson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -11184,38 +10019,28 @@
     "qb_room": [
       {
         "name": "Devon Dampier",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "4",
-        "active": true
+        "jersey": "4"
       },
       {
         "name": "Brandon Rose",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Byrd Ficklin",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Kane Archer",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Michael Johnson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       }
     ],
     "key_transfers_in": [
@@ -11274,52 +10099,38 @@
     "qb_room": [
       {
         "name": "Jacob Conover",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Grady Brosterhous",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Bryson Barnes",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "McCae Hillstead",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Crew Cacciacarne",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Brady Goodman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "",
-        "active": true
+        "jersey": ""
       },
       {
         "name": "Kaleb Maryland",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "",
-        "active": true
+        "jersey": ""
       }
     ],
     "key_transfers_in": [
@@ -11380,38 +10191,28 @@
     "qb_room": [
       {
         "name": "Blaze Berlowitz",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Whit Muschamp",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Jack Elliott",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Drew Cowart",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Jared Curtis",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       }
     ],
     "key_transfers_in": [
@@ -11473,38 +10274,28 @@
     "qb_room": [
       {
         "name": "Beau Pribula",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Eli Holstein",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Boone Lourd",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Cole Geer",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Ely Hamrick",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -11564,31 +10355,23 @@
     "qb_room": [
       {
         "name": "Ethan Grunkemeyer",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       },
       {
         "name": "Kelden Ryan",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Bryce Baker",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "22",
-        "active": true
+        "jersey": "22"
       },
       {
         "name": "Troy Huhn",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       }
     ],
     "key_transfers_in": [
@@ -11649,38 +10432,28 @@
     "qb_room": [
       {
         "name": "Gio Lopez",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Billy Johnson",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Steele Pizzella",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Gannon Jones",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Grant Lawless",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -11741,24 +10514,18 @@
     "qb_room": [
       {
         "name": "Elijah Brown",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Dash Beierly",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "9",
-        "active": true
+        "jersey": "9"
       },
       {
         "name": "Treston McMillan",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       }
     ],
     "key_transfers_in": [
@@ -11820,31 +10587,23 @@
     "qb_room": [
       {
         "name": "Julian Dugger",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "2",
-        "active": true
+        "jersey": "2"
       },
       {
         "name": "Caden Pinnick",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Gavin Gray",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       },
       {
         "name": "Owen Eshelman",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "17",
-        "active": true
+        "jersey": "17"
       }
     ],
     "key_transfers_in": [
@@ -11905,52 +10664,38 @@
     "qb_room": [
       {
         "name": "Max Brown",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Michael Hawkins Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "3",
-        "active": true
+        "jersey": "3"
       },
       {
         "name": "Scotty Fox Jr.",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Wyatt Walker Brown",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Jyron Hughley",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "John Johnson III",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Max Anderson",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "19",
-        "active": true
+        "jersey": "19"
       }
     ],
     "key_transfers_in": [
@@ -12012,24 +10757,18 @@
     "qb_room": [
       {
         "name": "Caleb McMickle",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Brock Glenn",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "11",
-        "active": true
+        "jersey": "11"
       },
       {
         "name": "Cam O'Hara",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       }
     ],
     "key_transfers_in": [
@@ -12089,31 +10828,23 @@
     "qb_room": [
       {
         "name": "Broc Lowry",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "12",
-        "active": true
+        "jersey": "12"
       },
       {
         "name": "Trey Petty",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       },
       {
         "name": "Mason Reynolds",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "13",
-        "active": true
+        "jersey": "13"
       },
       {
         "name": "Jaxson Dosh",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "16",
-        "active": true
+        "jersey": "16"
       }
     ],
     "key_transfers_in": [
@@ -12174,38 +10905,28 @@
     "qb_room": [
       {
         "name": "Colton Joseph",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "1",
-        "active": true
+        "jersey": "1"
       },
       {
         "name": "Deuce Adams",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "8",
-        "active": true
+        "jersey": "8"
       },
       {
         "name": "Danny O'Neil",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "18",
-        "active": true
+        "jersey": "18"
       },
       {
         "name": "Carter Smith",
-        "pos": "QB",
         "class": "Sophomore",
-        "jersey": "5",
-        "active": true
+        "jersey": "5"
       },
       {
         "name": "Ryan Hopkins",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "10",
-        "active": true
+        "jersey": "10"
       }
     ],
     "key_transfers_in": [
@@ -12266,38 +10987,28 @@
     "qb_room": [
       {
         "name": "Tyler Hughes",
-        "pos": "QB",
         "class": "Senior",
-        "jersey": "6",
-        "active": true
+        "jersey": "6"
       },
       {
         "name": "Landon Sims",
-        "pos": "QB",
         "class": "Junior",
-        "jersey": "14",
-        "active": true
+        "jersey": "14"
       },
       {
         "name": "Mason Drube",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "7",
-        "active": true
+        "jersey": "7"
       },
       {
         "name": "Taylor Hasselbeck",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "15",
-        "active": true
+        "jersey": "15"
       },
       {
         "name": "Tyler Franklin",
-        "pos": "QB",
         "class": "Freshman",
-        "jersey": "34",
-        "active": true
+        "jersey": "34"
       }
     ],
     "key_transfers_in": [
